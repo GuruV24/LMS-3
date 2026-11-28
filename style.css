@@ -1,0 +1,117 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+  font-size: 1rem;
+}
+
+/* Flexbox header */
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: black;
+  padding: 6px 10px;
+  background-color: #eee;
+  border-radius: 4px;
+}
+
+.nav a:hover {
+  background-color: #ffd8a8;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 20px auto;
+}
+
+section {
+  margin-bottom: 25px;
+}
+
+/* CSS Grid for cards (1 column on mobile) */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+.card-box {
+  container-type: inline-size;
+}
+
+.card {
+  background-color: white;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.card:hover {
+  border-color: #ff6b00;
+  background-color: #fff9f5;
+}
+
+.card h3 {
+  margin: 0 0 6px 0;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+}
+
+/* Container query */
+@container (min-width: 350px) {
+  .card {
+    padding: 20px;
+  }
+}
+
+.footer {
+  text-align: center;
+  padding: 15px;
+  background-color: white;
+  border-top: 1px solid #ddd;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+  .header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop */
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
